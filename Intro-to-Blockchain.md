@@ -46,3 +46,4 @@ A submitted transaction includes the following information:
 ![Transaction flow](https://github.com/ssudhir123/python_blockchain_app/blob/master/Screen%20Shot%202020-10-26%20at%2012.13.20%20AM.png)
 
 ## Write a Blockchain From Scratch
+[Blockchain from Scratch](https://colab.research.google.com/drive/1__AneWLXyR613S9ZzyOHfWXEcom8Uv2b)
