@@ -22,7 +22,7 @@
 
 **EVM**: The Ethereum Virtual Machine (EVM) is the runtime environment for smart contracts in Ethereum. All smart contracts and state changes on the Ethereum blockchain are executed by transactions.
  
-**Smart Contracts ** are the executable programs that run on the Ethereum blockchain.
+**Smart Contracts** are the executable programs that run on the Ethereum blockchain.
  **Transaction** 
 ## End-2-End Transaction flow
 Transaction:
