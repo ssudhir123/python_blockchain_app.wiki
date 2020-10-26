@@ -41,3 +41,4 @@ A submitted transaction includes the following information:
 * **gasLimit**– the maximum amount of gas units that can be consumed by the transaction. Units of gas represent computational steps
 * **gasPrice**– the fee the sender pays per unit of gas
 
+ [LifeCycle of an Ethereum Transaction](https://medium.com/blockchannel/life-cycle-of-an-ethereum-transaction-e5c66bae0f6e)
