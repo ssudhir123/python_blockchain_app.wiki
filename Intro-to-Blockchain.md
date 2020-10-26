@@ -1,4 +1,4 @@
-## Introduction and Overview of Blockchain (with Ethereum) 
+![Transaction flow](https://github.com/ssudhir123/python_blockchain_app/blob/master/Screen%20Shot%202020-10-26%20at%2012.13.20%20AM.png)## Introduction and Overview of Blockchain (with Ethereum) 
 
    A blockchain is best described as a public database that is updated and shared across many computers in a network.
 
