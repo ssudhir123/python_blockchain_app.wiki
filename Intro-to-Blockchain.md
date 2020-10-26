@@ -22,8 +22,22 @@
 
 **EVM**: The Ethereum Virtual Machine (EVM) is the runtime environment for smart contracts in Ethereum. All smart contracts and state changes on the Ethereum blockchain are executed by transactions.
  
+**Smart Contracts ** are the executable programs that run on the Ethereum blockchain.
  **Transaction** 
 ## End-2-End Transaction flow
+Transaction:
+An Ethereum transaction refers to an action initiated by an externally-owned account, in other words an account managed by a human, not a contract. For example, if Bob sends Alice 1 ETH, Bob's account must be debited and Alice's must be credited. This state-changing action takes place within a transaction.
 
-## Write a Blockchain
+Transactions, which change the state of the EVM, need to be broadcast to the whole network. Any node can broadcast a request for a transaction to be executed on the EVM; after this happens, a miner will execute the transaction and propagate the resulting state change to the rest of the network.
+
+Transactions require a fee and must be mined to become valid. To make this overview simpler we'll cover gas fees and mining elsewhere.
+
+A submitted transaction includes the following information:
+
+* **recipient**– the receiving address (if an externally-owned account, the transaction will transfer value. If a contract account, the transaction will execute the contract code)
+* **signature**– the identifier of the sender. This is generated when the sender's private key signs the transaction and confirms the sender has authorised this transaction
+* **value**– amount of ETH to transfer from sender to recipient (in WEI, a denomination of ETH)
+* **data**– optional field to include arbitrary data
+* **gasLimit**– the maximum amount of gas units that can be consumed by the transaction. Units of gas represent computational steps
+* **gasPrice**– the fee the sender pays per unit of gas
 
